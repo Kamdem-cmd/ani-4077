@@ -1,0 +1,8 @@
+Pourquoi un compteur :
+Dans un jeu livré (release), les assertions sont généralement désactivées ou tueraient le processus en cas d'échec, ce qui est inacceptable pour le joueur. Un compteur intégré au rapport permet au contraire de continuer l'exécution proprement, de collecter des télémétries réelles et de signaler visuellement l'anomalie sans interrompre la partie.
+
+Ce que fait un jeu livre :
+Un jeu livré peut utiliser ce compteur pour déclencher une alerte discrète ou un journal de diagnostic, appliquer un repli sécurisé (ignorer l'objet invalide ou limiter le budget de la passe suivante) et conserver la stabilité de l'image au lieu de planter.
+
+Pourquoi une barre minimale :
+Dans le scénario B, `REFUSES` vaut `1` face à un maximum `M = 94` et une largeur `W = 60` : le calcul brut `1 * 60 / 94` donnerait `0` en division entière, faisant disparaître la barre. Imposer une longueur minimale de `1` pour toute valeur strictement positive garantit que même un unique refus reste visible sur l'affichage de contrôle (`ALERTE OUI`) et ne passe pas inaperçu.

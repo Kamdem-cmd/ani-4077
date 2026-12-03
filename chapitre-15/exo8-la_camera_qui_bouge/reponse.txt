@@ -1,0 +1,8 @@
+Pourquoi l'interface reste :
+Les éléments d'interface (`INTERFACE`) représentent l'affichage tête haute (HUD, barres de vie, jauges) ancré à l'écran : ils ne font pas partie de l'espace de la scène et ne doivent ni se déplacer ni changer d'échelle quand la caméra se déplace ou zoome, comme le montre `vie` qui reste en `-700 -900` dans le scénario A et `barre` qui reste en `0 950` dans le scénario B.
+
+Ou vit la camera :
+La caméra ne doit vivre ni dans l'interface graphique bas niveau (qui ignore la notion de scène et de monde et sert aussi à l'UI), ni à l'intérieur de chaque objet (où elle dupliquerait l'état et casserait la cohérence globale). Elle vit au niveau de la passe ou du rendu du monde, où l'on transforme les objets `MONDE` avant de tester leur visibilité à l'écran.
+
+Ce que l'elimination economise :
+Dans le scénario A à `T 4`, `roc` est entièrement à gauche de l'écran (`-1800 + 150 = -1650 < -1000`) et passe `HORS` : 1 dessin est évité (`DESSINES 2 EVITES 1`), ce qui économise la soumission de l'objet, ses liaisons d'état et le remplissage de ses pixels sur l'écran.

@@ -1,0 +1,194 @@
+[2026-12-01 16:13:46.840] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 21px
+
+[2026-12-01 16:13:46.863] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 2048x2048, 2125 points non nuls
+
+[2026-12-01 16:13:46.881] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 17px
+
+[2026-12-01 16:13:46.895] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 1024x1024, 1493 points non nuls
+
+[2026-12-01 16:13:46.908] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 13px
+
+[2026-12-01 16:13:46.949] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 1024x1024, 956 points non nuls
+
+[2026-12-01 16:13:47.045] [INF] [default] [NkAppFonts.h:25 in NkLoadFallbackFonts] -> [NKCode] polices de repli : C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/
+
+[2026-12-01 16:13:47.072] [WRN] [default] [NkContextFactory.cpp:46 in Create] -> [NkContextFactory][DBG] Create begin api=DirectX 11
+[2026-12-01 16:13:47.072] [INF] [default] [NkGpuPolicy.cpp:114 in ApplyPreContext] -> [NkGpuPolicy] api=DirectX 11 pref=Default vendor=Any adapterIndex=-1
+[2026-12-01 16:13:47.072] [WRN] [default] [NkContextFactory.cpp:95 in Create] -> [NkContextFactory][DBG] Context allocated ptr=0x21e22ea3488
+[2026-12-01 16:13:47.072] [WRN] [default] [NkContextFactory.cpp:97 in Create] -> [NkContextFactory][DBG] Initialize begin
+[2026-12-01 16:13:47.243] [INF] [default] [NkDX11Context.cpp:208 in CreateDeviceAndSwapchain] -> [NkDX11] D3D11CreateDevice OK with 11_1+ (chosen FL=0xB100)
+
+[2026-12-01 16:13:47.244] [INF] [default] [NkDX11Context.cpp:242 in CreateDeviceAndSwapchain] -> [NkDX11] Using adapter #0 vendor=0x8086 device=0x5916
+
+[2026-12-01 16:13:47.245] [INF] [default] [NkDX11Context.cpp:269 in CreateDeviceAndSwapchain] -> [NkDX11] Device+Swapchain OK (feature level B100, VRAM 128 MB)
+
+[2026-12-01 16:13:47.257] [INF] [default] [NkDX11Context.cpp:144 in Initialize] -> [NkDX11] Ready a?" DirectX 11 | VRAM 128 MB
+
+[2026-12-01 16:13:47.257] [WRN] [default] [NkContextFactory.cpp:103 in Create] -> [NkContextFactory][DBG] Initialize success
+[2026-12-01 16:13:47.257] [INF] [default] [NkContextFactory.cpp:105 in Create] -> [NkContextFactory] Context created: DirectX 11
+
+[2026-12-01 16:13:47.257] [INF] [default] [NkRenderer2DFactory.cpp:39 in Create] -> [NkRenderer2DFactory] Creating 2D renderer for API: DirectX 11
+[2026-12-01 16:13:47.275] [INF] [default] [NkDX11Renderer2D.cpp:317 in Initialize] -> [NkDX11-2D] Initialized
+[2026-12-01 16:13:47.275] [INF] [default] [NkRenderer2DFactory.cpp:102 in Create] -> [NkRenderer2DFactory] 2D renderer created: DirectX 11
+[2026-12-01 16:13:47.285] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 16px
+
+[2026-12-01 16:13:47.293] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 16px
+
+[2026-12-01 16:13:47.294] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/NotoSans-Regular.ttf(569208o)
+
+[2026-12-01 16:13:47.308] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/NotoSansSC-Regular.ttf(10559284o)
+
+[2026-12-01 16:13:47.745] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():32023 glyphes rasterises, atlas 4096x4096, 51198 points non nuls
+
+[2026-12-01 16:13:48.562] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'SourceCodePro' chargee : 15px
+
+[2026-12-01 16:13:48.569] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1077 glyphes rasterises, atlas 1024x1024, 686 points non nuls
+
+[2026-12-01 16:13:48.596] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'SourceCodePro' chargee : 15px
+
+[2026-12-01 16:13:48.601] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1077 glyphes rasterises, atlas 1024x1024, 686 points non nuls
+
+[2026-12-01 16:13:48.627] [INF] [default] [: in ] -> [nkcode] dossier de l'executable : C:/Users/SMART/AppData/Local/Programs/NKCode
+[2026-12-01 16:13:48.627] [INF] [default] [: in ] -> [nkcode] emplacement : C:\Users\SMART\AppData\Local\NKCode\emplacement.cfg (deja a jour)
+[2026-12-01 16:13:48.627] [INF] [default] [: in ] -> [nkcode] Jenga EMBARQUE actif (aucun Python systeme requis)
+[2026-12-01 16:13:48.630] [INF] [default] [: in ] -> [nkcode] constructions : Jenga embarque, dans NKCode (aucun Python a installer)
+[2026-12-01 16:13:57.481] [INF] [default] [NkAppIcons.h:238 in NkChargerJeuIcones] -> [NKCode] textures (logo, icones) : C:/Users/SMART/AppData/Local/Programs/NKCode/data/textures/
+
+[2026-12-01 16:13:57.498] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? actuel ? (Actuel) catalogue : C:/Users/SMART/AppData/Local/Programs/NKCode/data/textures/icon/
+
+[2026-12-01 16:13:57.498] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? pastilles ? (Pastilles) integre : C:/Users/SMART/AppData/Local/Programs/NKCode/data/extensions/pastilles/
+
+[2026-12-01 16:13:57.498] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? trait ? (Trait) catalogue : C:/Users/SMART/AppData/Local/Programs/NKCode/data/extensions/trait/
+
+[2026-12-01 16:13:57.887] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-01 16:13:57.887] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-01 16:13:57.947] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-01 16:13:57.975] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-01 16:13:58.021] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1615 points non nuls
+
+[2026-12-01 16:13:58.076] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-01 16:13:58.796] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'SourceCodePro' chargee : 15px
+
+[2026-12-01 16:13:58.806] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1077 glyphes rasterises, atlas 1024x1024, 686 points non nuls
+
+[2026-12-01 16:13:58.874] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 15px
+
+[2026-12-01 16:13:58.901] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-01 16:13:58.902] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/NotoSans-Regular.ttf(569208o)
+
+[2026-12-01 16:13:58.911] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/NotoSansSC-Regular.ttf(10559284o)
+
+[2026-12-01 16:13:59.670] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():32023 glyphes rasterises, atlas 4096x4096, 45836 points non nuls
+
+[2026-12-01 16:14:01.484] [INF] [default] [: in ] -> [lsp] compile_commands.json : 10 entree(s)
+[2026-12-01 16:14:01.558] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-01 16:14:01.606] [INF] [default] [: in ] -> [term] demarre dans: D:/ENSPY/AN-GAP_4/teguis/ani-4077/chapitre-10
+[2026-12-01 16:14:01.883] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-01 16:14:04.911] [INF] [default] [: in ] -> [jenga-embed] NKCode est lance sans console : flux standard absents a la creation de l'interpreteur : stdout stderr stdin
+[2026-12-01 16:14:04.912] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-01 16:14:09.982] [INF] [default] [: in ] -> [ac] index projet PRET: 1423 types, 9524 membres, 1385 fonctions
+[2026-12-01 16:14:10.983] [INF] [default] [: in ] -> [hover] 'pour' -> (commentaire/chaine)
+[2026-12-01 16:17:47.855] [INF] [default] [: in ] -> [hover] 'fonctions' L24:C29 -> des fonctions
+[2026-12-01 16:18:05.117] [INF] [default] [: in ] -> [hover] 'AUCUN' L20:C16 -> (rien)
+[2026-12-01 16:18:07.974] [INF] [default] [: in ] -> [hover] 'plus' L18:C15 -> au plus
+[2026-12-01 16:18:17.739] [INF] [default] [: in ] -> [hover] 'useconfig' L11:C6 -> (rien)
+[2026-12-01 16:18:20.609] [INF] [default] [: in ] -> [hover] 'useconfig' L11:C6 -> (rien)
+[2026-12-01 16:19:41.017] [INF] [default] [: in ] -> [hover] 'usemon3d' L15:C6 -> def usemon3d(modules=None, extra_includes=None)
+[2026-12-01 16:33:08.109] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2026.38 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-01 16:33:15.557] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 286 image(s) (9087.32 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : deroulant de la barre
+[2026-12-01 16:33:30.943] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2060.4 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-01 16:34:07.674] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2015.22 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-01 16:34:17.396] [INF] [default] [: in ] -> [hover] 'targetarchs' L12:C4 -> (rien)
+[2026-12-01 16:34:19.224] [INF] [default] [: in ] -> [hover] 'detected' L16:C30 -> (rien)
+[2026-12-01 16:34:22.976] [INF] [default] [: in ] -> [hover] 'MonRhi' -> (commentaire/chaine)
+[2026-12-01 16:35:03.441] [INF] [default] [: in ] -> [hover] 'useconfig' L14:C4 -> (rien)
+[2026-12-01 16:35:13.883] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-01 16:35:34.450] [INF] [default] [: in ] -> [hover] 'mon3d_bibliotheque' -> (commentaire/chaine)
+[2026-12-01 16:35:35.967] [INF] [default] [: in ] -> [hover] 'Essai' -> (commentaire/chaine)
+[2026-12-01 16:35:40.779] [INF] [default] [: in ] -> [hover] 'Essai' -> (commentaire/chaine)
+[2026-12-01 16:35:41.953] [INF] [default] [: in ] -> [hover] 'Essai' -> (commentaire/chaine)
+[2026-12-01 16:35:44.150] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-01 16:36:11.503] [INF] [default] [: in ] -> [hover] 'extra_includes' L129:C18 -> (rien)
+[2026-12-01 16:37:26.197] [INF] [default] [: in ] -> [hover] 'KIT_MODULES' L116:C23 -> extra KIT_MODULES
+[2026-12-01 16:37:38.275] [INF] [default] [: in ] -> [hover] 'ValueError' L111:C18 -> raise ValueError(
+[2026-12-01 16:37:39.539] [INF] [default] [: in ] -> [hover] 'module' L112:C22 -> chaque module
+[2026-12-01 16:37:41.139] [INF] [default] [: in ] -> [hover] 'raise' L111:C12 -> (rien)
+[2026-12-01 16:37:42.318] [INF] [default] [: in ] -> [hover] 'name' L110:C11 -> ? name
+[2026-12-01 16:38:35.655] [INF] [default] [: in ] -> [hover] 'NKEvent' L60:C5 -> (rien)
+[2026-12-01 16:38:38.471] [INF] [default] [: in ] -> [hover] 'NKLogger' L64:C5 -> (rien)
+[2026-12-01 16:38:39.149] [INF] [default] [: in ] -> [hover] 'NKThreading' L65:C5 -> (rien)
+[2026-12-01 16:39:06.666] [INF] [default] [: in ] -> [hover] 'KIT_DEPENDS' L115:C23 -> extra KIT_DEPENDS
+[2026-12-01 16:39:24.908] [INF] [default] [: in ] -> [hover] 'modules' L101:C11 -> les modules
+[2026-12-01 16:39:27.276] [INF] [default] [: in ] -> [hover] '_kit_selection' L100:C4 -> def _kit_selection(modules=None)
+[2026-12-01 16:39:32.383] [INF] [default] [: in ] -> [hover] 'plus' L101:C28 -> au plus
+[2026-12-01 16:39:36.342] [INF] [default] [: in ] -> [hover] 'modules' L126:C31 -> les modules
+[2026-12-01 16:39:38.128] [INF] [default] [: in ] -> [hover] 'modules' L126:C31 -> les modules
+[2026-12-01 16:39:41.477] [INF] [default] [: in ] -> [hover] 'modules' L126:C31 -> les modules
+[2026-12-01 16:40:12.443] [INF] [default] [: in ] -> [jenga] info (embarque) : 62 ligne(s), 4 projet(s), 16 chaine(s) de compilation
+[2026-12-01 16:40:12.859] [INF] [default] [: in ] -> [jenga] info (embarque) : 31 ligne(s), 2 projet(s), 8 chaine(s) de compilation
+[2026-12-01 16:40:13.337] [INF] [default] [: in ] -> [lsp] drapeaux de compilation changes : clangd redemarre
+[2026-12-01 16:40:13.342] [INF] [default] [: in ] -> [lsp] compile_commands.json : 15 entree(s)
+[2026-12-01 16:40:13.361] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-01 16:40:13.534] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-01 16:40:42.145] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2024.08 ms : porte(s) R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-01 16:40:43.910] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 114 image(s) (3788.48 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-01 16:40:52.927] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-01 16:40:52.943] [INF] [default] [: in ] -> [lsp] compile_commands.json : 15 entree(s)
+[2026-12-01 16:40:52.968] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-01 16:40:53.162] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-01 16:40:54.363] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-01 16:40:54.558] [INF] [default] [: in ] -> [lsp] drapeaux de compilation changes : clangd redemarre
+[2026-12-01 16:40:54.570] [INF] [default] [: in ] -> [lsp] compile_commands.json : 17 entree(s)
+[2026-12-01 16:40:54.585] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-01 16:40:54.722] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-01 16:40:54.939] [INF] [default] [: in ] -> [chk] git indisponible ici - bascule sur le balayage maison
+[2026-12-01 16:41:16.433] [INF] [default] [: in ] -> [jenga] info (embarque) : 62 ligne(s), 4 projet(s), 16 chaine(s) de compilation
+[2026-12-01 16:41:17.257] [INF] [default] [: in ] -> [jenga] info (embarque) : 31 ligne(s), 2 projet(s), 8 chaine(s) de compilation
+[2026-12-01 16:41:18.675] [INF] [default] [: in ] -> [lsp] drapeaux de compilation changes : clangd redemarre
+[2026-12-01 16:41:18.685] [INF] [default] [: in ] -> [lsp] compile_commands.json : 17 entree(s)
+[2026-12-01 16:41:18.703] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-01 16:41:18.868] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-01 16:41:25.808] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2023.63 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-01 16:42:03.037] [INF] [default] [: in ] -> [hover] 'mon3d_application' -> (commentaire/chaine)
+[2026-12-01 16:42:03.612] [INF] [default] [: in ] -> [hover] 'mon3d_application' -> (commentaire/chaine)
+[2026-12-01 16:42:06.099] [INF] [default] [: in ] -> [hover] 'usemon3d' -> (commentaire/chaine)
+[2026-12-01 16:42:07.671] [INF] [default] [: in ] -> [hover] 'src' -> (commentaire/chaine)
+[2026-12-01 16:42:08.388] [INF] [default] [: in ] -> [hover] 'src' -> (commentaire/chaine)
+[2026-12-01 16:42:09.480] [INF] [default] [: in ] -> [hover] 'src' -> (commentaire/chaine)
+[2026-12-01 16:42:11.021] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-01 16:42:11.497] [INF] [default] [: in ] -> [jenga] info (embarque) : 35 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-01 16:42:22.962] [INF] [default] [: in ] -> [hover] 'mecanisme' -> (commentaire/chaine)
+[2026-12-01 16:45:15.824] [INF] [default] [: in ] -> [hover] 'Release' -> (commentaire/chaine)
+[2026-12-01 16:45:26.139] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-01 16:45:26.830] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-01 16:49:08.742] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2082.8 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-01 16:50:12.595] [INF] [default] [: in ] -> [jenga] info (embarque) : 62 ligne(s), 4 projet(s), 16 chaine(s) de compilation
+[2026-12-01 16:50:13.108] [INF] [default] [: in ] -> [lsp] drapeaux de compilation changes : clangd redemarre
+[2026-12-01 16:50:13.118] [INF] [default] [: in ] -> [lsp] compile_commands.json : 17 entree(s)
+[2026-12-01 16:50:13.134] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-01 16:50:13.358] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-01 16:50:42.250] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2012.57 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-01 16:53:00.938] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2093.59 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-01 16:53:08.415] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 150 image(s) (3835.23 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : deroulant de la barre
+[2026-12-01 16:56:01.032] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2015.24 ms : porte(s) R(saisie reservee) ; popupDepth 1 ; sources ouvertes : question de fermeture
+[2026-12-01 17:01:09.435] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2016.25 ms : porte(s) R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-01 17:01:11.745] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 116 image(s) (4326.6 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-01 17:01:13.010] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-01 17:01:13.032] [INF] [default] [: in ] -> [lsp] compile_commands.json : 17 entree(s)
+[2026-12-01 17:01:13.406] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-01 17:01:13.406] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-01 17:01:19.286] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2000.32 ms : porte(s) R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-01 17:01:21.887] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 130 image(s) (4601.07 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-01 17:01:25.650] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-01 17:01:25.675] [INF] [default] [: in ] -> [lsp] compile_commands.json : 17 entree(s)
+[2026-12-01 17:01:25.695] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-01 17:01:26.086] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-01 17:01:26.440] [INF] [default] [: in ] -> [jenga] info (embarque) : 31 ligne(s), 2 projet(s), 8 chaine(s) de compilation
+[2026-12-01 17:01:37.474] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2001.17 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-01 17:01:56.808] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2010.28 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-01 17:03:11.705] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 857 image(s) (70428.4 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : deroulant de la barre
+[2026-12-01 18:03:54.319] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2014.9 ms : porte(s) A(appModal) ; popupDepth 0 ; sources ouvertes : deroulant de la barre
+[2026-12-01 18:04:07.179] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 109 image(s) (1809.43 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer

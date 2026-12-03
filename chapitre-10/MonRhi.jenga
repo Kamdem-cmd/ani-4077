@@ -19,13 +19,14 @@ from Jenga import *
 
 # useconfig charge la methodologie et propage ses symboles a ce fichier.
 # C'est le mecanisme qu'emploie Nkentseu.jenga pour ses cent un modules.
-useconfig("../config/mon3d.jenga")
+# useconfig("../config/mon3d.jenga")
+useconfig("Mon3D/Mon3D.jenga")
 
 with workspace("MonRhiWks", location="."):
     configurations(["Debug", "Release"])
 
     with project("MonRhi"):
-        mon3d_bibliotheque()
+        usemon3d()
 
     with project("Essai"):
-        mon3d_application("Essai")
+        usemon3d()

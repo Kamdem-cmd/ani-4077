@@ -1,0 +1,405 @@
+[2026-12-01 17:18:13.443] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 21px
+
+[2026-12-01 17:18:13.476] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 2048x2048, 2125 points non nuls
+
+[2026-12-01 17:18:13.494] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 17px
+
+[2026-12-01 17:18:13.508] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 1024x1024, 1493 points non nuls
+
+[2026-12-01 17:18:13.519] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 13px
+
+[2026-12-01 17:18:13.534] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1381 glyphes rasterises, atlas 1024x1024, 956 points non nuls
+
+[2026-12-01 17:18:13.547] [INF] [default] [NkAppFonts.h:25 in NkLoadFallbackFonts] -> [NKCode] polices de repli : C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/
+
+[2026-12-01 17:18:13.569] [WRN] [default] [NkContextFactory.cpp:46 in Create] -> [NkContextFactory][DBG] Create begin api=DirectX 11
+[2026-12-01 17:18:13.569] [INF] [default] [NkGpuPolicy.cpp:114 in ApplyPreContext] -> [NkGpuPolicy] api=DirectX 11 pref=Default vendor=Any adapterIndex=-1
+[2026-12-01 17:18:13.569] [WRN] [default] [NkContextFactory.cpp:95 in Create] -> [NkContextFactory][DBG] Context allocated ptr=0x1e27add0998
+[2026-12-01 17:18:13.569] [WRN] [default] [NkContextFactory.cpp:97 in Create] -> [NkContextFactory][DBG] Initialize begin
+[2026-12-01 17:18:13.717] [INF] [default] [NkDX11Context.cpp:208 in CreateDeviceAndSwapchain] -> [NkDX11] D3D11CreateDevice OK with 11_1+ (chosen FL=0xB100)
+
+[2026-12-01 17:18:13.717] [INF] [default] [NkDX11Context.cpp:242 in CreateDeviceAndSwapchain] -> [NkDX11] Using adapter #0 vendor=0x8086 device=0x5916
+
+[2026-12-01 17:18:13.718] [INF] [default] [NkDX11Context.cpp:269 in CreateDeviceAndSwapchain] -> [NkDX11] Device+Swapchain OK (feature level B100, VRAM 128 MB)
+
+[2026-12-01 17:18:13.720] [INF] [default] [NkDX11Context.cpp:144 in Initialize] -> [NkDX11] Ready a?" DirectX 11 | VRAM 128 MB
+
+[2026-12-01 17:18:13.720] [WRN] [default] [NkContextFactory.cpp:103 in Create] -> [NkContextFactory][DBG] Initialize success
+[2026-12-01 17:18:13.720] [INF] [default] [NkContextFactory.cpp:105 in Create] -> [NkContextFactory] Context created: DirectX 11
+
+[2026-12-01 17:18:13.720] [INF] [default] [NkRenderer2DFactory.cpp:39 in Create] -> [NkRenderer2DFactory] Creating 2D renderer for API: DirectX 11
+[2026-12-01 17:18:13.736] [INF] [default] [NkDX11Renderer2D.cpp:317 in Initialize] -> [NkDX11-2D] Initialized
+[2026-12-01 17:18:13.736] [INF] [default] [NkRenderer2DFactory.cpp:102 in Create] -> [NkRenderer2DFactory] 2D renderer created: DirectX 11
+[2026-12-01 17:18:13.746] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 16px
+
+[2026-12-01 17:18:13.753] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 16px
+
+[2026-12-01 17:18:13.754] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/NotoSans-Regular.ttf(569208o)
+
+[2026-12-01 17:18:13.760] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/NotoSansSC-Regular.ttf(10559284o)
+
+[2026-12-01 17:18:14.110] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():32023 glyphes rasterises, atlas 4096x4096, 51198 points non nuls
+
+[2026-12-01 17:18:14.416] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'SourceCodePro' chargee : 15px
+
+[2026-12-01 17:18:14.421] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1077 glyphes rasterises, atlas 1024x1024, 686 points non nuls
+
+[2026-12-01 17:18:14.437] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'SourceCodePro' chargee : 15px
+
+[2026-12-01 17:18:14.442] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1077 glyphes rasterises, atlas 1024x1024, 686 points non nuls
+
+[2026-12-01 17:18:14.458] [INF] [default] [: in ] -> [nkcode] dossier de l'executable : C:/Users/SMART/AppData/Local/Programs/NKCode
+[2026-12-01 17:18:14.458] [INF] [default] [: in ] -> [nkcode] emplacement : C:\Users\SMART\AppData\Local\NKCode\emplacement.cfg (deja a jour)
+[2026-12-01 17:18:14.458] [INF] [default] [: in ] -> [nkcode] Jenga EMBARQUE actif (aucun Python systeme requis)
+[2026-12-01 17:18:14.460] [INF] [default] [: in ] -> [nkcode] constructions : Jenga embarque, dans NKCode (aucun Python a installer)
+[2026-12-01 17:18:18.233] [INF] [default] [NkAppIcons.h:238 in NkChargerJeuIcones] -> [NKCode] textures (logo, icones) : C:/Users/SMART/AppData/Local/Programs/NKCode/data/textures/
+
+[2026-12-01 17:18:18.248] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? actuel ? (Actuel) catalogue : C:/Users/SMART/AppData/Local/Programs/NKCode/data/textures/icon/
+
+[2026-12-01 17:18:18.248] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? pastilles ? (Pastilles) integre : C:/Users/SMART/AppData/Local/Programs/NKCode/data/extensions/pastilles/
+
+[2026-12-01 17:18:18.248] [INF] [default] [NkAppIcons.h:252 in NkChargerJeuIcones] -> [NKCode] jeu d'icones ? trait ? (Trait) catalogue : C:/Users/SMART/AppData/Local/Programs/NKCode/data/extensions/trait/
+
+[2026-12-01 17:18:18.410] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-01 17:18:18.410] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-01 17:18:18.433] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-01 17:18:18.439] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-01 17:18:18.469] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1615 points non nuls
+
+[2026-12-01 17:18:18.486] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-01 17:18:18.605] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'SourceCodePro' chargee : 15px
+
+[2026-12-01 17:18:18.622] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1077 glyphes rasterises, atlas 1024x1024, 686 points non nuls
+
+[2026-12-01 17:18:18.682] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 15px
+
+[2026-12-01 17:18:18.701] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'DejaVuSansMono' chargee : 15px
+
+[2026-12-01 17:18:18.704] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/NotoSans-Regular.ttf(569208o)
+
+[2026-12-01 17:18:18.714] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/NotoSansSC-Regular.ttf(10559284o)
+
+[2026-12-01 17:18:19.355] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():32023 glyphes rasterises, atlas 4096x4096, 45836 points non nuls
+
+[2026-12-01 17:18:20.445] [INF] [default] [: in ] -> [jenga-embed] NKCode est lance sans console : flux standard absents a la creation de l'interpreteur : stdout stderr stdin
+[2026-12-01 17:18:20.445] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-01 17:18:20.533] [INF] [default] [: in ] -> [lsp] compile_commands.json : 18 entree(s)
+[2026-12-01 17:18:20.555] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-01 17:18:20.597] [INF] [default] [: in ] -> [term] demarre dans: D:/ENSPY/AN-GAP_4/teguis/ani-4077/chapitre-09
+[2026-12-01 17:18:20.721] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-01 17:18:25.727] [INF] [default] [: in ] -> [ac] index projet PRET: 1418 types, 9546 membres, 1389 fonctions
+[2026-12-01 17:18:34.621] [INF] [default] [: in ] -> [hover] 'with' L24:C6 -> (rien)
+[2026-12-01 17:18:40.088] [INF] [default] [: in ] -> [hover] 'with' L24:C6 -> (rien)
+[2026-12-01 17:20:17.387] [INF] [default] [: in ] -> [hover] 'projet' L30:C48 -> (rien)
+[2026-12-01 17:39:43.728] [INF] [default] [: in ] -> [hover] 'exo2' L33:C18 -> (rien)
+[2026-12-01 17:39:48.877] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'SourceCodePro' chargee : 14px
+
+[2026-12-01 17:39:48.884] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1077 glyphes rasterises, atlas 1024x1024, 622 points non nuls
+
+[2026-12-01 17:39:49.988] [INF] [default] [: in ] -> [hover] 'C' L26:C20 -> (rien)
+[2026-12-01 17:40:04.351] [INF] [default] [: in ] -> [hover] 'files' L13:C4 -> (rien)
+[2026-12-01 18:19:26.368] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2059.17 ms : porte(s) R(saisie reservee) ; popupDepth 1 ; sources ouvertes : question de fermeture
+[2026-12-03 05:50:02.560] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2008 ms : porte(s) R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-03 05:50:09.802] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-03 05:50:09.802] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-03 05:50:09.857] [INF] [default] [: in ] -> [lsp] compile_commands.json : 18 entree(s)
+[2026-12-03 05:50:10.062] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-03 05:50:10.073] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-03 05:50:10.119] [INF] [default] [: in ] -> [term] demarre dans: D:/ENSPY/AN-GAP_4/teguis/ani-4077
+[2026-12-03 05:50:10.267] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-03 06:12:22.055] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2006.74 ms : porte(s) O(souris sur popup) ; popupDepth 1 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-03 06:12:39.049] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 136 image(s) (13051.1 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : A(appModal)+O(souris sur popup) ; popupDepth 1 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-03 06:13:36.751] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2032.02 ms : porte(s) O(souris sur popup) ; popupDepth 2 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-03 08:06:57.342] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2072.77 ms : porte(s) R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-03 08:07:01.836] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 149 image(s) (6566.78 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-03 08:07:05.507] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-03 08:07:05.507] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-03 08:07:05.516] [INF] [default] [: in ] -> [lsp] compile_commands.json : 18 entree(s)
+[2026-12-03 08:07:05.595] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-03 08:07:05.595] [INF] [default] [: in ] -> [term] demarre dans: D:/ENSPY/AN-GAP_4/teguis/ani-4087
+[2026-12-03 08:07:05.606] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-03 08:07:06.215] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-03 08:09:23.451] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-03 08:09:23.532] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:23.562] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 2025 points non nuls
+
+[2026-12-03 08:09:23.734] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Bold.ttf(343972o)
+
+[2026-12-03 08:09:23.738] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:23.793] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x2048, 9260 points non nuls
+
+[2026-12-03 08:09:24.116] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-03 08:09:24.119] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:24.164] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x2048, 2169 points non nuls
+
+[2026-12-03 08:09:24.434] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\consola.ttf(459180o)
+
+[2026-12-03 08:09:24.437] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:24.469] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2302 glyphes rasterises, atlas 1024x1024, 1569 points non nuls
+
+[2026-12-03 08:09:24.570] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-03 08:09:24.576] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:24.625] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1888 points non nuls
+
+[2026-12-03 08:09:24.659] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-03 08:09:24.665] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:24.712] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x2048, 2135 points non nuls
+
+[2026-12-03 08:09:24.875] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Bold.ttf(343972o)
+
+[2026-12-03 08:09:24.882] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:24.930] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x2048, 2710 points non nuls
+
+[2026-12-03 08:09:25.143] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-03 08:09:25.149] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:25.184] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1561 points non nuls
+
+[2026-12-03 08:09:25.383] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Medium.ttf(342808o)
+
+[2026-12-03 08:09:25.385] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:25.414] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1494 points non nuls
+
+[2026-12-03 08:09:25.469] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-03 08:09:25.481] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:25.509] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1975 points non nuls
+
+[2026-12-03 08:09:25.567] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-SemiBold.ttf(343244o)
+
+[2026-12-03 08:09:25.570] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:25.599] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1429 points non nuls
+
+[2026-12-03 08:09:25.662] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-03 08:09:25.666] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:25.695] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1528 points non nuls
+
+[2026-12-03 08:09:29.415] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Bold.ttf(343972o)
+
+[2026-12-03 08:09:29.419] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:29.460] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x2048, 2472 points non nuls
+
+[2026-12-03 08:09:29.691] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\georgiaz.ttf(211780o)
+
+[2026-12-03 08:09:29.696] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:29.712] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1114 glyphes rasterises, atlas 1024x1024, 1019 points non nuls
+
+[2026-12-03 08:09:29.764] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Medium.ttf(342808o)
+
+[2026-12-03 08:09:29.766] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:29.801] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 2008 points non nuls
+
+[2026-12-03 08:09:43.017] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Bold.ttf(343972o)
+
+[2026-12-03 08:09:43.024] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:43.058] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x2048, 2205 points non nuls
+
+[2026-12-03 08:09:52.789] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Italic.ttf(346528o)
+
+[2026-12-03 08:09:52.796] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:09:52.839] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x2048, 2215 points non nuls
+
+[2026-12-03 08:10:03.429] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\cambria.ttc(1792664o)
+
+[2026-12-03 08:10:03.435] [INF] [default] [NkFontAtlas.cpp:369 in Build] -> [NkFontAtlas] InitFontFace echec config0
+
+[2026-12-03 08:10:03.456] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\georgia.ttf(219712o)
+
+[2026-12-03 08:10:03.460] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:10:03.478] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1113 glyphes rasterises, atlas 1024x1024, 1699 points non nuls
+
+[2026-12-03 08:10:03.517] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\cambria.ttc(1792664o)
+
+[2026-12-03 08:10:03.517] [INF] [default] [NkFontAtlas.cpp:369 in Build] -> [NkFontAtlas] InitFontFace echec config0
+
+[2026-12-03 08:10:03.521] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\georgia.ttf(219712o)
+
+[2026-12-03 08:10:03.523] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:10:03.538] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1113 glyphes rasterises, atlas 1024x1024, 1107 points non nuls
+
+[2026-12-03 08:10:03.569] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-Regular.ttf(342484o)
+
+[2026-12-03 08:10:03.577] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:10:03.604] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 1024x1024, 1461 points non nuls
+
+[2026-12-03 08:10:03.637] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\cambria.ttc(1792664o)
+
+[2026-12-03 08:10:03.638] [INF] [default] [NkFontAtlas.cpp:369 in Build] -> [NkFontAtlas] InitFontFace echec config0
+
+[2026-12-03 08:10:03.642] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\georgia.ttf(219712o)
+
+[2026-12-03 08:10:03.648] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:10:03.667] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1113 glyphes rasterises, atlas 1024x1024, 889 points non nuls
+
+[2026-12-03 08:10:03.720] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\cambria.ttc(1792664o)
+
+[2026-12-03 08:10:03.721] [INF] [default] [NkFontAtlas.cpp:369 in Build] -> [NkFontAtlas] InitFontFace echec config0
+
+[2026-12-03 08:10:03.721] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\georgia.ttf(219712o)
+
+[2026-12-03 08:10:03.723] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:10:03.738] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():1113 glyphes rasterises, atlas 1024x1024, 563 points non nuls
+
+[2026-12-03 08:14:22.217] [INF] [default] [: in ] -> [ui] barre H : clic (maxScrollX=700, wrap=0)
+[2026-12-03 08:14:29.223] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:/Users/SMART/AppData/Local/Programs/NKCode/data/fonts/visionneuses/Inter_28pt-BoldItalic.ttf(348088o)
+
+[2026-12-03 08:14:29.230] [INF] [default] [NkFontAtlas.cpp:259 in AddFontFromFile] -> [NkFontAtlas] TTF lu:C:\Windows\Fonts\seguisym.ttf(2454728o)
+
+[2026-12-03 08:14:29.311] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():2147 glyphes rasterises, atlas 2048x2048, 2745 points non nuls
+
+[2026-12-03 08:14:47.135] [INF] [default] [: in ] -> [hover] 'espace' L12:C62 -> (rien)
+[2026-12-03 08:15:04.927] [INF] [default] [: in ] -> [hover] 'reellement' L10:C93 -> doivent reellement
+[2026-12-03 08:15:07.209] [INF] [default] [: in ] -> [hover] 'reellement' L10:C93 -> doivent reellement
+[2026-12-03 08:15:45.558] [INF] [default] [: in ] -> [hover] 'Bas' L11:C199 -> ? Bas
+[2026-12-03 08:15:46.821] [INF] [default] [: in ] -> [ui] barre H : clic (maxScrollX=878, wrap=0)
+[2026-12-03 08:15:56.639] [INF] [default] [: in ] -> [hover] 'Apres' L4:C4 -> (rien)
+[2026-12-03 08:16:53.665] [INF] [default] [: in ] -> [hover] 'encoche' L12:C86 -> (rien)
+[2026-12-03 08:44:57.915] [INF] [default] [: in ] -> [hover] 'Exercice' L1:C2 -> (rien)
+[2026-12-03 13:36:10.813] [INF] [default] [: in ] -> [hover] 'telephone' L12:C34 -> - telephone
+[2026-12-03 13:36:22.946] [INF] [default] [NkEditorShell.cpp:272 in NkDetecterGel] -> [portes] l'entree du corps est masquee depuis 2009.61 ms : porte(s) R(saisie reservee) ; popupDepth 0 ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-03 13:36:27.575] [WRN] [default] [NkEditorShell.cpp:299 in NkDetecterGel] -> [gel] LE CORPS NE REPOND PLUS : 166 image(s) (6639.26 ms) sans que rien bouge, 3 geste(s) ignore(s) -- porte(s) : R(saisie reservee) ; popupDepth 0 ; activeId libre ; focus texte non ; drag titre non ; sources ouvertes : aucune que NKCode sache nommer
+[2026-12-03 13:36:37.064] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-03 13:36:37.064] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-03 13:36:37.084] [ERR] [default] [NkSocket.cpp:567 in Create] -> [NKNet] bind() failed: code 10048
+[2026-12-03 13:36:37.088] [INF] [default] [: in ] -> [lsp] compile_commands.json : 18 entree(s)
+[2026-12-03 13:36:37.391] [INF] [default] [: in ] -> [term] nouveau terminal: Windows PowerShell
+[2026-12-03 13:36:37.391] [INF] [default] [: in ] -> [term] demarre dans: D:/ENSPY/AN-GAP_4/teguis/ani-4077/chapitre-15
+[2026-12-03 13:36:37.413] [INF] [default] [: in ] -> [lsp] clangd lance, initialize envoye (C:/Users/SMART/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/clangd.exe)
+[2026-12-03 13:36:37.413] [INF] [default] [: in ] -> [lsp] clangd PRET (initialise)
+[2026-12-03 13:36:42.206] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 13:36:55.972] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-03 13:37:08.561] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-03 13:37:09.135] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 13:37:09.433] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-03 13:37:10.034] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 13:42:43.943] [INF] [default] [: in ] -> [hover] 'projet' L30:C47 -> (rien)
+[2026-12-03 13:42:47.184] [INF] [default] [: in ] -> [hover] 'exo1' L30:C18 -> (rien)
+[2026-12-03 13:42:48.386] [INF] [default] [: in ] -> [hover] 'exo1' L30:C18 -> (rien)
+[2026-12-03 13:42:51.233] [INF] [default] [: in ] -> [hover] 'exo1' L30:C18 -> (rien)
+[2026-12-03 13:42:51.790] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-03 13:42:53.034] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-03 13:42:53.542] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 13:42:53.713] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 13:44:05.554] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo1-les_deux_vues\main.cpp
+[2026-12-03 14:06:32.895] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo1-les_deux_vues\main.cpp
+[2026-12-03 14:06:38.641] [INF] [default] [: in ] -> [hover] 'une_passe_hors_ecran' L45:C23 -> (rien)
+[2026-12-03 14:06:40.840] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo1-les_deux_vues\main.cpp
+[2026-12-03 14:06:52.547] [INF] [default] [: in ] -> [hover] 'projet' L33:C44 -> (rien)
+[2026-12-03 14:06:58.380] [INF] [default] [: in ] -> [hover] 'exo2' L33:C18 -> (rien)
+[2026-12-03 14:06:58.396] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-03 14:06:58.680] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 14:06:59.054] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-03 14:06:59.351] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 14:07:38.974] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo2-soumettre_dans_le_desordre\main.cpp
+[2026-12-03 14:08:05.134] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo2-soumettre_dans_le_desordre\main.cpp
+[2026-12-03 14:08:08.156] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo2-soumettre_dans_le_desordre\main.cpp
+[2026-12-03 14:23:49.205] [INF] [default] [: in ] -> [hover] 'exo3' L36:C18 -> (rien)
+[2026-12-03 14:23:51.135] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-03 14:23:51.384] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 14:23:51.453] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 14:24:01.173] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo3-les_trois_refus\main.cpp
+[2026-12-03 14:24:10.888] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo3-les_trois_refus\main.cpp
+[2026-12-03 14:24:13.206] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo3-les_trois_refus\main.cpp
+[2026-12-03 14:25:06.512] [INF] [default] [: in ] -> [hover] 'exo4' L39:C18 -> (rien)
+[2026-12-03 14:25:07.914] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 14:25:09.010] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 14:25:10.261] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-03 14:25:10.477] [INF] [default] [: in ] -> [hover] 'exo4' L39:C18 -> (rien)
+[2026-12-03 14:25:10.661] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 14:25:10.693] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 14:25:11.035] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-03 14:25:11.440] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 14:25:25.253] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo4-fusionner_deux_appels\main.cpp
+[2026-12-03 14:25:29.705] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo4-fusionner_deux_appels\main.cpp
+[2026-12-03 14:25:32.283] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo4-fusionner_deux_appels\main.cpp
+[2026-12-03 17:06:15.074] [INF] [default] [: in ] -> [hover] 'projet' L42:C40 -> (rien)
+[2026-12-03 17:06:18.423] [INF] [default] [: in ] -> [hover] 'exo5' L42:C18 -> (rien)
+[2026-12-03 17:06:21.148] [INF] [default] [: in ] -> [hover] 'exo5' L42:C18 -> (rien)
+[2026-12-03 17:06:21.522] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-03 17:06:22.227] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-03 17:06:22.634] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 17:06:22.848] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 17:06:55.419] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo5-deux_vidages\main.cpp
+[2026-12-03 17:06:55.633] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo5-deux_vidages\main.cpp
+[2026-12-03 17:06:58.832] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo5-deux_vidages\main.cpp
+[2026-12-03 17:07:33.580] [INF] [default] [: in ] -> [hover] 'for' -> (mot-cle)
+[2026-12-03 17:08:40.343] [INF] [default] [: in ] -> [hover] 'exo6' L45:C18 -> (rien)
+[2026-12-03 17:08:42.745] [INF] [default] [: in ] -> [hover] 'exo6' L45:C18 -> (rien)
+[2026-12-03 17:08:44.984] [INF] [default] [: in ] -> [hover] 'exo6' L45:C18 -> (rien)
+[2026-12-03 17:08:45.945] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-03 17:08:46.366] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 17:08:46.413] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 17:09:04.209] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo6-le_rang_rendu_gratuit\main.cpp
+[2026-12-03 17:09:04.971] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo6-le_rang_rendu_gratuit\main.cpp
+[2026-12-03 17:09:09.543] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo6-le_rang_rendu_gratuit\main.cpp
+[2026-12-03 17:09:10.198] [INF] [default] [: in ] -> [hover] 'include' L48:C9 -> with include(")
+[2026-12-03 17:09:34.727] [INF] [default] [: in ] -> [hover] 'projet' L48:C46 -> (rien)
+[2026-12-03 17:09:38.534] [INF] [default] [: in ] -> [hover] 'exo7' L48:C18 -> (rien)
+[2026-12-03 17:09:39.840] [INF] [default] [: in ] -> [hover] 'exo7' L48:C18 -> (rien)
+[2026-12-03 17:10:40.269] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo7-le_tri_par_cle\main.cpp
+[2026-12-03 17:11:32.659] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo7-le_tri_par_cle\main.cpp
+[2026-12-03 17:11:38.156] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo7-le_tri_par_cle\main.cpp
+[2026-12-03 17:13:38.771] [INF] [default] [: in ] -> [hover] 'exo8' L51:C18 -> (rien)
+[2026-12-03 17:13:39.815] [INF] [default] [: in ] -> [hover] 'exo8' L51:C18 -> (rien)
+[2026-12-03 17:13:43.528] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-03 17:13:45.593] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 17:13:45.655] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 17:14:03.991] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo8-la_camera_qui_bouge\differee.cpp
+[2026-12-03 17:14:07.542] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo8-la_camera_qui_bouge\camera.cpp
+[2026-12-03 17:14:07.871] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo8-la_camera_qui_bouge\camera.cpp
+[2026-12-03 17:14:11.051] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo8-la_camera_qui_bouge\camera.cpp
+[2026-12-03 17:15:46.293] [INF] [default] [: in ] -> [hover] 'OpenGL' L8:C28 -> Pourquoi OpenGL
+[2026-12-03 17:15:50.752] [INF] [default] [: in ] -> [hover] 'est' L8:C134 -> (rien)
+[2026-12-03 17:16:53.556] [INF] [default] [: in ] -> [hover] 'le_nom_qui_sert_a_quelque_chose' L54:C23 -> (rien)
+[2026-12-03 17:16:57.019] [INF] [default] [: in ] -> [hover] 'exo9' L54:C18 -> (rien)
+[2026-12-03 17:16:58.214] [INF] [default] [: in ] -> [hover] 'exo9' L54:C18 -> (rien)
+[2026-12-03 17:17:36.264] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo9-le_rapport_affiche\noms.cpp
+[2026-12-03 17:17:37.421] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo9-le_rapport_affiche\barres.cpp
+[2026-12-03 17:17:37.571] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo9-le_rapport_affiche\barres.cpp
+[2026-12-03 17:17:42.213] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo9-le_rapport_affiche\barres.cpp
+[2026-12-03 17:17:56.280] [INF] [default] [: in ] -> [hover] 'table' L8:C21 -> la table
+[2026-12-03 17:18:01.368] [INF] [default] [: in ] -> [hover] 'pour' L8:C227 -> compteur pour
+[2026-12-03 17:18:12.285] [INF] [default] [: in ] -> [hover] 'pour' L8:C227 -> compteur pour
+[2026-12-03 17:19:37.933] [INF] [default] [: in ] -> [hover] 'exo10' L57:C18 -> (rien)
+[2026-12-03 17:19:40.743] [INF] [default] [: in ] -> [hover] 'exo10' L57:C18 -> (rien)
+[2026-12-03 17:19:41.601] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-03 17:19:42.363] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 17:19:42.584] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 17:19:46.265] [INF] [default] [: in ] -> [hover] 'exo10' L57:C18 -> (rien)
+[2026-12-03 17:19:46.474] [INF] [default] [: in ] -> [jenga] info (embarque) : 58 ligne(s), 0 projet(s), 16 chaine(s) de compilation
+[2026-12-03 17:19:47.383] [INF] [default] [: in ] -> [jenga] info (embarque) : 29 ligne(s), 0 projet(s), 8 chaine(s) de compilation
+[2026-12-03 17:19:47.383] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 17:19:47.609] [INF] [default] [: in ] -> [flags] le calcul des drapeaux a echoue : ceux d'avant sont gardes (clangd continue)
+[2026-12-03 17:21:28.209] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo10-deux_couches_un_seul_sens\muet.cpp
+[2026-12-03 17:21:31.468] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo10-deux_couches_un_seul_sens\couches.cpp
+[2026-12-03 17:21:34.095] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo10-deux_couches_un_seul_sens\couches.cpp
+[2026-12-03 17:21:37.419] [INF] [default] [: in ] -> [lsp] 0 diagnostic(s) <- D:\ENSPY\AN-GAP_4\teguis\ani-4077\chapitre-15\exo10-deux_couches_un_seul_sens\couches.cpp
