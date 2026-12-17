@@ -1,0 +1,8 @@
+Pourquoi la boite gonfle :
+Lorsqu'un rectangle ou parallélépipède aligné sur les axes tourne d'un angle intermédiaire comme `30°` dans le scénario A (`ANGLE 30 SERREE 3.500 3.550 BOITE 4.866 4.830 SURFACE 189`), ses coins projetés sur les axes `X` et `Z` s'écartent davantage que les points réels du maillage ; la boîte englobante alignée autour des 8 coins tournés atteint `4.866 × 4.830` contre `3.500 × 3.550` pour la boîte serrée des points tournés, soit `189 %` de surface (`+89 %` d'espace vide).
+
+Quand la calculer :
+La boîte englobante du modèle (et l'échelle de normalisation `ECHELLE`) se calcule une seule fois au chargement / à la création du maillage dans son repère local, et non à chaque image : les dimensions locales du modèle ne changent pas quand il est déplacé ou tourné, et recalculer sur tous les sommets à chaque image coûterait du temps CPU inutile.
+
+Ce que revele une boite alignee :
+Une boîte alignée sur les axes du monde (AABB) est simple et rapide à tester pour des intersections ou du tri grossier, mais dès que le modèle tourne, elle perd la précision de l'orientation réelle de l'objet et enferme des volumes vides autour des coins en diagonale, ce qui dégrade la finesse des tests de proximité ou de visibilité.

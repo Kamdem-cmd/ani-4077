@@ -1,0 +1,8 @@
+Mes mesures :
+Sur mon poste de développement (PC/portable sous Windows, compilé avec optimisation `-O2` / `-O3`, médiane sur plusieurs exécutions pour chaque taille de plan), la recherche linéaire reste quasi instantanée sur `d = 10` (`600` coins, rapport `57`), commence à grimper nettement sur `d = 40` (`9 600` coins, `8 032 040` comparaisons, rapport `836`), et devient très coûteuse sur `d = 80` (`38 400` coins, `127 632 080` comparaisons, rapport `3 323`), tandis qu'une table de hachage reste en temps amorti quasi constant par coin.
+
+Le seuil sur ma machine :
+Le seuil de bascule pratique se situe autour de `d ≈ 25 à 30` (environ `600` à `1 500` sommets uniques / `3 000` à `5 400` coins), là où le coût quadratique de la recherche linéaire dépasse nettement le surcoût d'allocation et de hachage d'une table de hachage.
+
+Pourquoi la bibliotheque reste lineaire :
+Pour une bibliothèque qui ne gère que quelques dizaines de noms (ou d'éléments), une recherche linéaire est simple, contiguë en mémoire (`cache-friendly`), sans allocation dynamique de nœuds ni calcul de hachage, et les quelques dizaines de comparaisons coûtent moins cher que la gestion d'une structure de hachage.
