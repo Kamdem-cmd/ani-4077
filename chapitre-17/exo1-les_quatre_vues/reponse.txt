@@ -1,0 +1,8 @@
+Ce que dit la vue normales :
+La vue NORMALES révèle l'orientation de surface portée par chaque sommet et permet de repérer les arêtes vives (deux sommets partageant la même position spatiale mais ayant des normales différentes) : dans le scénario A, la position `(1, 1, 1)` est partagée par les sommets 0 (`255 128 128`) et 1 (`128 255 128`), soit `ARETES VIVES 1`, alors que dans le scénario B les sommets 0 et 1 à `(0, 0, 1)` partagent la même normale (`175 175 175`), soit `ARETES VIVES 0`.
+
+Ce que dit la vue uv :
+La vue UV montre la répartition et la continuité des coordonnées de texture `(u, v)` modulo 1 sur le maillage, révélant les coutures ou répétitions : dans le scénario B, les sommets 0 et 1 à la même position `(0, 0, 1)` ont des UV différents (`UV 64 191 64` contre `UV 0 128 64`), ce qui trahit une discontinuité/couture d'UV indépendamment de la normale ou de la texture.
+
+Ce que dit la vue tangentes :
+La vue TANGENTES montre l'orientation du repère tangent le long de la surface (utile pour le relief / normal mapping), mais elle est la plus difficile à lire à l'œil : les tangentes sont définies relativement au paramétrage UV et à l'orientation de la surface, et une même direction physique ou un décalage de `0,5` autour de `128` donne des teintes peu intuitives (comme `128 128 0` ou `212 43 128`) sans repère visuel direct.
