@@ -1,0 +1,8 @@
+La voie que je choisis :
+Je choisis un état de commande (ou de dessin) plutôt qu'une description de passe figée : dans le scénario A, l'alternance UNE/DEUX produit `DONNE PASSES 5 BASCULES 4`, et dans le scénario C `DONNE PASSES 6 BASCULES 5`, tandis que le tri stable (`UNE` puis `DEUX`) ramène ces coûts à `TRIE PASSES 2 BASCULES 1` dans les deux cas. Porter l'information sur la commande permet au moteur de trier et de regrouper les objets librement tout en conservant le réglage d'élimination attaché à chaque dessin.
+
+Ce que coute l'autre voie :
+Imposer le réglage uniquement au niveau de la passe oblige à découper ou multiplier les passes dès qu'un matériau double-face apparaît au milieu d'une scène (`5` passes dans le scénario A, `6` dans le scénario C), ce qui casse la continuité du tri par nuanceur ou texture et augmente le nombre de passes si l'on ne regroupe pas. Le tri regroupe tous les `UNE` puis tous les `DEUX` (`2` passes et `1` bascule), mais au prix de séparer les objets selon leur face plutôt que selon d'autres états de rendu.
+
+Ce que l'interface ne doit pas savoir :
+L'interface haut niveau d'un matériau ou d'une commande doit seulement exprimer l'intention géométrique/matérielle (« deux faces » ou « une face »), sans connaître les appels bas niveau OpenGL (`glEnable(GL_CULL_FACE)`, `glDisable(GL_CULL_FACE)`, `glCullFace`, ni la convention d'enroulement `GL_CCW`/`GL_CW`), afin que le backend graphique reste interchangeable et encapsulé.
